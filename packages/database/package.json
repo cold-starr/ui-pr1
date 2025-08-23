@@ -9,7 +9,7 @@
 		"zod": "^4.0.17"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "2.2.0",
+		"@biomejs/biome": "2.2.2",
 		"@repo/tsconfig": "workspace:*",
 		"@types/node": "24.3.0",
 		"dotenv-cli": "^10.0.0",
